@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="App Tech Solutions provides professional web development and digital technology services."
+    />
+    <title>App Tech Solutions</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2212%22 fill=%22%2310213b%22/><text x=%2232%22 y=%2241%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Arial%22 font-size=%2222%22 font-weight=%22700%22>ATS</text></svg>"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="App Tech Solutions home">
+        <span class="brand-mark">ATS</span>
+        <span>App Tech <strong>Solutions</strong></span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="header-call" href="tel:+919479592970">Call Now</a>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Digital solutions for growing businesses</p>
+          <h1>Technology that helps your business move <span>forward.</span></h1>
+          <p class="hero-text">
+            We build practical websites and digital tools designed around your goals,
+            customers, and brand.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contact">Send an enquiry</a>
+            <a class="button button-secondary" href="#services">Explore services</a>
+          </div>
+        </div>
+        <div class="hero-panel" aria-label="Business technology services">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="panel-card panel-card-main">
+            <span class="panel-icon">&lt;/&gt;</span>
+            <strong>Custom digital solutions</strong>
+            <small>Built for your business</small>
+          </div>
+          <div class="panel-card panel-card-small panel-card-top">
+            <span>01</span>
+            <strong>Web</strong>
+          </div>
+          <div class="panel-card panel-card-small panel-card-bottom">
+            <span>02</span>
+            <strong>Mobile</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="services" id="services">
+        <div class="section-heading">
+          <p class="eyebrow">What we do</p>
+          <h2>Reliable services for the digital world</h2>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-number">01</div>
+            <h3>Website Development</h3>
+            <p>Responsive, accessible websites that present your business clearly and professionally.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-number">02</div>
+            <h3>App Development</h3>
+            <p>Purpose-built mobile and web applications focused on useful features and easy use.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-number">03</div>
+            <h3>Digital Support</h3>
+            <p>Practical digital consulting, maintenance, and support for your existing technology.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="about-copy">
+          <p class="eyebrow">About App Tech Solutions</p>
+          <h2>Clear communication. Practical solutions.</h2>
+          <p>
+            App Tech Solutions works closely with clients to understand their needs and
+            create dependable digital solutions without unnecessary complexity.
+          </p>
+        </div>
+        <div class="contact-list" aria-label="Contact options">
+          <a href="tel:+919479592970">
+            <span>Phone</span>
+            <strong>+91 9479592970</strong>
+          </a>
+          <a href="https://wa.me/919479592970" target="_blank" rel="noopener noreferrer">
+            <span>WhatsApp</span>
+            <strong>+91 9479592970</strong>
+          </a>
+          <a href="mailto:apptechsolutions88@gmail.com">
+            <span>Email</span>
+            <strong>apptechsolutions88@gmail.com</strong>
+          </a>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="contact-heading">
+          <p class="eyebrow">Get in touch</p>
+          <h2>Tell us about your project</h2>
+          <p>The enquiry form sends your details directly to our WhatsApp.</p>
+        </div>
+        <form id="enquiry-form">
+          <div class="form-row">
+            <label>
+              Name
+              <input type="text" name="name" autocomplete="name" required />
+            </label>
+            <label>
+              Phone
+              <input type="tel" name="phone" autocomplete="tel" required />
+            </label>
+          </div>
+          <label>
+            Email
+            <input type="email" name="email" autocomplete="email" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button class="button button-primary" type="submit">Send via WhatsApp</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="#home">
+        <span class="brand-mark">ATS</span>
+        <span>App Tech <strong>Solutions</strong></span>
+      </a>
+      <p>&copy; <span id="year"></span> App Tech Solutions</p>
+    </footer>
+
+    <a
+      class="whatsapp-float"
+      href="https://wa.me/919479592970"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat with App Tech Solutions on WhatsApp"
+    >
+      WA
+    </a>
+
+    <script src="script.js"></script>
+  </body>
+</html>
